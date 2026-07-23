@@ -32,9 +32,10 @@
         font-size: 32px;
         text-align: center;
         letter-spacing: 2px;
-        padding: 10px;
-        
-        border: 1px solid black;
+        padding: 0;
+        margin: 0;
+        height: 125px;
+        border: none;
         background-color: white;
       }
 
@@ -71,7 +72,7 @@
         align-self: center;
         width: 3px;
         height: 20px;
-        margin: 0 14px;
+        margin: 0 6px;
         background-color: white;
       }
 
@@ -91,6 +92,7 @@
       }
 
       .free-banner-group{
+       max-width: 500px;
        font-size: 18px;
        font-weight: bold;
       }
@@ -157,7 +159,7 @@
         font-size: 14px;
         border: 1px solid black;
         background-color: white;
-        height: 800px;
+        height: 791px;
         margin-top: 10px;
       }
       .informationlog-header{
@@ -174,21 +176,34 @@
       .online-offline{
         color: red;
       }
+      .footer-label, .footer-line, .site-footer{
+        font-family: Arial, sans-serif;
+      }
+
+      .footer-divider{
+        border: none;
+        border-top: 1px solid black;
+        margin: auto auto 6px auto;
+        width: 100%;
+      }
+
       .footer-label{
         text-align: center;
-        margin: auto 0 0 0;
-        font-size: 10px;
+        margin: 0 auto;
+        font-size: 12px;
+        max-width: 800px;
       }
 
       .footer-line{
         text-align: center;
-        margin: 0;
-        font-size: 10px;
+        margin: 0 auto;
+        font-size: 12px;
+        max-width: 800px;
       }
 
       .site-footer{
         text-align: center;
-        font-size: 10px;
+        font-size: 12px;
         border: none;
         margin: 0;
       }
@@ -200,7 +215,7 @@
   This is a comment
   comment
   -->
-  <header class="homepageMain-header">bitsixtyfour</header>
+  <header class="homepageMain-header"></header>
 
   <div class="homepagetopui-nav">
     <button title="press me!" class="homepagetopui-button" onclick="window.location.href='index.html'">
@@ -299,6 +314,8 @@
   </div>
 </div>
 </div>
+
+<hr class="footer-divider">
 
 <p class="footer-label">Bitsixtyfour is a portal for free online games featuring content, badges, and customization created by <a href="#">Bitsixtyfour</a>, 2026.</p>
 <p class="footer-line">Bitsixtyfour is an independently run site and not affiliated with or sponsored by any brand or trademark holder.</p>
