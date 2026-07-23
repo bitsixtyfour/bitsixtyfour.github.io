@@ -1,3 +1,342 @@
-<header>bitsixtyfour</header>
-<p>paragraph of text</p>
-<button>button</button>
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Bitsixtyfour</title>
+    <style>
+      /*
+      comment
+      comment
+      */
+      body{
+        background-color: rgb(109,157,240);
+        font-family: "Brush Script MT", cursive;
+        margin: 0;
+
+      }
+      .page-content{
+        background-color: rgb(200,220,255);
+        width: fit-content;
+        min-height: 100vh;
+        margin: 0 auto;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+
+      }
+      button{
+        cursor: pointer;
+      }
+      .homepageMain-header{
+        color: black;
+        font-weight: bold;
+        font-size: 32px;
+        text-align: center;
+        letter-spacing: 2px;
+        padding: 10px;
+        
+        border: 1px solid black;
+        background-color: white;
+      }
+
+      .homepagetopui-nav {
+        display: flex;
+        justify-content: space-between;
+
+        margin-top: -3px;
+        padding: 10px;
+        border: 1px solid black;
+        background-color: rgb(143, 177, 235)
+
+      }
+
+      .homepagetopui-button {
+        background: none;
+        color:white;
+        border: none;
+        text-align: center;
+        font-weight: bold;
+
+        font-family: inherit;
+        font-size: 20px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        letter-spacing: 2px;
+
+      }
+
+      .nav-divider {
+        align-self: center;
+        width: 3px;
+        height: 20px;
+        margin: 0 14px;
+        background-color: white;
+      }
+
+      .homepage-body-row{
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .video-section{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        border: 1px solid black;
+        padding: 6px;
+        margin-top: 10px;
+        margin-left: 10px;
+      }
+
+      .free-banner-group{
+       font-size: 18px;
+       font-weight: bold;
+      }
+
+      .free-banner{
+        margin: 0;
+        font-size: 36px;
+        font-weight: bold;
+      }
+
+      .free-tagline{
+        margin: 0;
+      }
+
+      .login-column{
+        display: inline-grid;
+        width: 280px;
+      }
+
+      .video-pane{
+        width: 500px;
+        height: 400px;
+        margin-top: 10px;
+      }
+
+      .video-pane video{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .homepage-login{
+        background-color: white;
+        border: 1px solid black;
+        padding: 6px;
+        margin-top: 10px;
+      }
+      .playNow-button{
+        display: block;
+        margin: 0 auto;
+      }
+
+      .homepage-login-label{
+        display: inline-block;
+        width: 80px;
+      }
+      .login-assist{
+        border: 1px solid black;
+        margin-top: -1px;
+        text-decoration: underline;
+        background-color: whitesmoke;
+        text-align: center;
+      }
+      .online-status p{
+        text-align: center;
+        font-size: 14px;
+        font-weight: bold;
+        color: black;
+        margin: 0;
+      }
+
+      .information-log{
+        padding: 6px;
+        font-size: 14px;
+        border: 1px solid black;
+        background-color: white;
+        height: 800px;
+        margin-top: 10px;
+      }
+      .informationlog-header{
+        text-indent: 6px;
+        margin: -7px -7px -12px -7px;
+        border: 1px solid black;
+        background-color: black;
+        color: yellow;
+
+      }
+      .todays-stats p{
+        margin: 0;
+      }
+      .online-offline{
+        color: red;
+      }
+      .footer-label{
+        text-align: center;
+        margin: auto 0 0 0;
+        font-size: 10px;
+      }
+
+      .footer-line{
+        text-align: center;
+        margin: 0;
+        font-size: 10px;
+      }
+
+      .site-footer{
+        text-align: center;
+        font-size: 10px;
+        border: none;
+        margin: 0;
+      }
+    </style>
+  </head>
+<body>
+<div class="page-content">
+  <!--
+  This is a comment
+  comment
+  -->
+  <header class="homepageMain-header">bitsixtyfour</header>
+
+  <div class="homepagetopui-nav">
+    <button title="press me!" class="homepagetopui-button" onclick="window.location.href='index.html'">
+      Home
+    </button>
+    <span class="nav-divider"></span>
+    <button title="press me!" class="homepagetopui-button" onclick="alert('good job!')">
+      Games
+    </button>
+    <span class="nav-divider"></span>
+    <button title="press me!" class="homepagetopui-button" onclick="alert('good job!')">
+      Players
+    </button>
+    <span class="nav-divider"></span>
+    <button title="press me!" class="homepagetopui-button" onclick="alert('good job!')">
+      Profile
+    </button>
+    <span class="nav-divider"></span>
+    <button title="press me!" class="homepagetopui-button" onclick="alert('good job!')">
+      Friends
+    </button>
+    <span class="nav-divider"></span>
+    <button title="press me!" class="homepagetopui-button" onclick="alert('good job!')">
+      Forum
+    </button>
+    <span class="nav-divider"></span>
+    <button title="press me!" class="homepagetopui-button" onclick="alert('good job!')">
+      Help
+    </button>
+  </div>
+
+<div class="homepage-body-row">
+<div class="login-column">
+  <div class="homepage-login">
+  <header>
+      Login & Play
+    </header>
+    <p>
+      <span class="homepage-login-label">Username:</span> <input type="text">
+    </p>
+    <p>
+      <span class="homepage-login-label">Password:</span> <input type="text">
+    </p>
+
+    <button class="playNow-button">
+      Play Now!
+    </button>
+  </div>
+  <div class="login-assist">
+    <a href="#">Create a new account!</a>
+    <!--
+    # represents where i need to put create links
+    -->
+    <br>
+    <a href="#">Forgot your password?</a>
+  </div>
+  <div class="online-status">
+    <p>x Users Online Now!</p>
+    <p>Server Status: <span class="online-offline">OFFLINE</span></p>
+  </div>
+  <div class="information-log">
+    <p class="informationlog-header">
+      Bixsixtyfour Online Playworld!
+    </p>
+    <p>
+      Bitsixtyfour is a free, online, pixelated universe designed to be played anywhere and anytime on your browser! Join me on the forum in shaping the direction of the game, I'm looking forward to reading your ideas. <a href="#">Create a free account</a> and jump right in!
+      <!--
+    # represents where i need to put create links
+    -->
+    </p>
+    <div class="todays-stats">
+    <p>
+      <b>Todays Stats</b>
+    </p>
+    <p>
+      Server Time: <span id="server-time"></span>
+    </p>
+    <p>
+      Peak at one time:
+    </p>
+    <p>
+      Logins:
+    </p>
+    </div>
+  </div>
+</div>
+
+<div class="video-section">
+  <div class="free-banner-group">
+    <header class="free-banner">Bitsixtyfour is Free!</header>
+    <p class="free-tagline">Imagination rules the world.</p>
+  </div>
+
+  <div class="video-pane">
+    <video src="testVideo.mp4" controls autoplay muted></video>
+  </div>
+</div>
+</div>
+
+<p class="footer-label">Bitsixtyfour is a portal for free online games featuring content, badges, and customization created by <a href="#">Bitsixtyfour</a>, 2026.</p>
+<p class="footer-line">Bitsixtyfour is an independently run site and not affiliated with or sponsored by any brand or trademark holder.</p>
+<p class="footer-line">Use of this site signifies your acceptance of the <a href="#">Terms and Conditions</a>.</p>
+<footer class="site-footer">
+  <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Contact Me!</a>
+</footer>
+</div>
+
+  <script>
+    //make sure script is at the bottom of body
+
+    function updateServerTime() {
+      const now = new Date();
+      const timeString = now.toLocaleTimeString('en-US', {
+        timeZone: 'America/Chicago',
+        hour: 'numeric',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true,
+        timeZoneName: 'short'
+      });
+      document.getElementById('server-time').textContent = timeString;
+    }
+
+    updateServerTime();
+    setInterval(updateServerTime, 1000);
+    //The above calculates the time in Todays stats.
+  
+    
+    
+    
+    
+    /*
+    comment1
+    comment2
+    comment3
+    */
+  </script>
+</body>
+</html>
